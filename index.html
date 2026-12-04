@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Lollipop: a browser you can make your own</title>
     <meta name="description" content="Lollipop is a private, fast web browser where you can change everything about how it looks." />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'none'" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'" />
     <link rel="icon" href="img/hard-candy-icon.svg" />
     <link rel="stylesheet" href="styles.css" />
+    <script src="download.js" defer></script>
   </head>
   <body>
     <header class="top">
@@ -25,13 +26,18 @@
         <p class="tagline">Sweet on the outside. Sharp on the inside.</p>
         <p class="lede">A private web browser you can shape into anything: every colour, font, corner and button is yours to change. Your messages, music, notes and Claude sit right beside the page.</p>
         <div class="cta">
-          <!-- Points at the latest published release. -->
-          <a class="button primary" href="https://github.com/Djdy12/lollipop-downloads/releases/latest">Download for Mac</a>
-          <a class="button" href="https://github.com/Djdy12/lollipop-downloads/releases/latest">Windows</a>
-          <a class="button" href="https://github.com/Djdy12/lollipop-downloads/releases/latest">Linux</a>
+          <!-- One button for your computer (download.js picks it); the links below cover the rest. -->
+          <a id="download" class="button primary big" href="https://github.com/Djdy12/lollipop-downloads/releases/latest/download/Lollipop-mac.dmg" data-file="mac">Download for Mac</a>
           <a class="button" href="#install">How to install</a>
         </div>
-        <p class="small">Free beta · macOS 12+ (Apple Silicon and Intel) · Windows 10/11 (64-bit) · Linux (AppImage or .deb)</p>
+        <p class="small other-downloads">
+          Free beta · Also for
+          <a href="https://github.com/Djdy12/lollipop-downloads/releases/latest/download/Lollipop-mac.dmg" data-os="mac">Mac</a> ·
+          <a href="https://github.com/Djdy12/lollipop-downloads/releases/latest/download/Lollipop-Setup-x64.exe" data-os="windows">Windows</a> ·
+          <a href="https://github.com/Djdy12/lollipop-downloads/releases/latest/download/Lollipop-x86_64.AppImage" data-os="linux">Linux (AppImage)</a> ·
+          <a href="https://github.com/Djdy12/lollipop-downloads/releases/latest/download/Lollipop-amd64.deb" data-os="linux-deb">Linux (.deb)</a>
+        </p>
+        <p class="small">macOS 12+ (Apple Silicon and Intel) · Windows 10/11 · Most Linux. <a href="https://github.com/Djdy12/lollipop-downloads/releases">All versions</a></p>
         <img class="shot" src="img/hero.jpg" alt="Lollipop's new tab page with a clock, top sites and a quick note" />
       </section>
 
@@ -103,24 +109,24 @@
       <section id="install" class="install">
         <h2>Installing the beta</h2>
         <p>Lollipop is a free beta and isn’t signed by Apple or Microsoft yet, so the first time you open it your computer asks you to confirm. It only takes a moment.</p>
-        <h3>Mac</h3>
+        <h3 id="install-mac">Mac</h3>
         <ol>
-          <li>Open the downloaded <code>Lollipop-…-mac.dmg</code> and drag Lollipop into <strong>Applications</strong>.</li>
+          <li>Open <code>Lollipop-mac.dmg</code> from your Downloads and drag Lollipop into <strong>Applications</strong>.</li>
           <li>Open Lollipop from Applications. macOS says it can’t verify the developer. Click <strong>Done</strong>.</li>
           <li>Open <strong>System Settings → Privacy &amp; Security</strong>, scroll down, and click <strong>Open Anyway</strong> next to Lollipop.</li>
           <li>Confirm with your password or Touch ID. From now on Lollipop opens normally.</li>
         </ol>
         <p class="small">The first time Lollipop opens, macOS may ask to use <strong>Lollipop Safe Storage</strong> in your Keychain. Click <strong>Always Allow</strong>: it keeps your saved logins encrypted.</p>
-        <h3>Windows</h3>
+        <h3 id="install-windows">Windows</h3>
         <ol>
-          <li>Run <code>Lollipop-Setup-…-x64.exe</code>.</li>
+          <li>Run <code>Lollipop-Setup-x64.exe</code> from your Downloads.</li>
           <li>If a blue “Windows protected your PC” screen appears, click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
           <li>Follow the installer. Lollipop appears in the Start menu.</li>
         </ol>
-        <h3>Linux</h3>
+        <h3 id="install-linux">Linux</h3>
         <ol>
-          <li><strong>AppImage</strong> (any Linux): make it runnable with <code>chmod +x Lollipop-*.AppImage</code>, then open it.</li>
-          <li><strong>.deb</strong> (Ubuntu, Debian, Mint): <code>sudo apt install ./Lollipop-*-amd64.deb</code>.</li>
+          <li><strong>AppImage</strong> (any Linux): make it runnable with <code>chmod +x Lollipop-x86_64.AppImage</code>, then open it.</li>
+          <li><strong>.deb</strong> (Ubuntu, Debian, Mint): <code>sudo apt install ./Lollipop-amd64.deb</code>.</li>
         </ol>
         <p class="small">Lollipop tells you when a new version is ready. Install it over the old one; your tabs, themes and settings stay.</p>
       </section>
