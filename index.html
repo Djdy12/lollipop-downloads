@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lollipop: a browser you can make your own</title>
+    <meta name="description" content="Lollipop is a private, fast web browser where you can change everything about how it looks." />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'none'" />
+    <link rel="icon" href="img/hard-candy-icon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="#"><img src="img/hard-candy-icon.svg" alt="" width="32" height="32" /> Lollipop</a>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#install">Install</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img class="wordmark" src="img/hard-candy-wordmark.svg" alt="lollipop" />
+        <p class="tagline">Sweet on the outside. Sharp on the inside.</p>
+        <p class="lede">A private web browser you can shape into anything: every colour, font, corner and button is yours to change. Your messages, music, notes and Claude sit right beside the page.</p>
+        <div class="cta">
+          <!-- Points at the latest published release. -->
+          <a class="button primary" href="https://github.com/Djdy12/lollipop-downloads/releases/latest">Download for Mac</a>
+          <a class="button" href="https://github.com/Djdy12/lollipop-downloads/releases/latest">Windows</a>
+          <a class="button" href="https://github.com/Djdy12/lollipop-downloads/releases/latest">Linux</a>
+          <a class="button" href="#install">How to install</a>
+        </div>
+        <p class="small">Free beta · macOS 12+ (Apple Silicon and Intel) · Windows 10/11 (64-bit) · Linux (AppImage or .deb)</p>
+        <img class="shot" src="img/hero.jpg" alt="Lollipop's new tab page with a clock, top sites and a quick note" />
+      </section>
+
+      <section id="features" class="features">
+        <h2>Made to be yours</h2>
+        <div class="grid">
+          <article>
+            <h3>Customize anything</h3>
+            <p>Point at any part of Lollipop, click it, and restyle it: colours, size, corners, fonts, shadows, or hide it. Save it all as a theme and share it.</p>
+          </article>
+          <article>
+            <h3>Six built-in looks</h3>
+            <p>Hard Candy, Pinwheel, Afterhours, Pixel Pop, Melt and Bubblegum, with animated backgrounds, glass and glow. Or start from scratch.</p>
+          </article>
+          <article>
+            <h3>Workspaces</h3>
+            <p>Keep School, Music and Work apart. Close a workspace and its tabs wait for you, even after a restart.</p>
+          </article>
+          <article>
+            <h3>Messages beside the page</h3>
+            <p>WhatsApp, Telegram, Messenger, Instagram, Discord and Slack in a side panel, with unread counts. No more switching tabs.</p>
+          </article>
+          <article>
+            <h3>Ask Claude about any page</h3>
+            <p>Summaries, key points and answers about what you’re reading, right next to it, using your own Claude account or API key.</p>
+          </article>
+          <article>
+            <h3>Music, notes and more</h3>
+            <p>Control Spotify or Apple Music from the toolbar. Jot notes, clip pages, and send them to Apple Notes.</p>
+          </article>
+          <article>
+            <h3>For builders</h3>
+            <p>A Dev panel for requests, console, storage and device sizes, and a Hack panel to remix any site for yourself or check a site’s security.</p>
+          </article>
+          <article>
+            <h3>One box for everything</h3>
+            <p>Press ⌘K to run any command, switch theme, jump to a tab or find a page. Every shortcut can be changed.</p>
+          </article>
+          <article>
+            <h3>Split view and reader mode</h3>
+            <p>Two pages side by side with ⌘\, and clutter-free articles in your theme’s colours with ⌥⌘R.</p>
+          </article>
+          <article>
+            <h3>Chrome extensions</h3>
+            <p>Add your password manager and favourite extensions from the Chrome Web Store. They never run in private windows.</p>
+          </article>
+          <article>
+            <h3>Moving in is easy</h3>
+            <p>Bring your bookmarks and history from Chrome, Brave, Arc, Edge, Vivaldi or Safari in one click.</p>
+          </article>
+        </div>
+        <div class="themes">
+          <figure><img src="img/theme-afterhours.jpg" alt="The Afterhours theme" /><figcaption>Afterhours</figcaption></figure>
+          <figure><img src="img/theme-pixel-pop.jpg" alt="The Pixel Pop theme" /><figcaption>Pixel Pop</figcaption></figure>
+          <figure><img src="img/theme-melt.jpg" alt="The Melt theme" /><figcaption>Melt</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="privacy" class="privacy">
+        <h2>Private by default</h2>
+        <ul>
+          <li><strong>Ads and trackers blocked</strong> using EasyList, EasyPrivacy and more.</li>
+          <li><strong>Third-party cookies blocked</strong>, tracking codes stripped from links, HTTPS first.</li>
+          <li><strong>No telemetry.</strong> Lollipop doesn’t collect anything about you. It only contacts the internet to load your pages, refresh its block lists, and check for new versions (you can turn that off).</li>
+          <li><strong>Private windows</strong> forget everything when you close them.</li>
+        </ul>
+      </section>
+
+      <section id="install" class="install">
+        <h2>Installing the beta</h2>
+        <p>Lollipop is a free beta and isn’t signed by Apple or Microsoft yet, so the first time you open it your computer asks you to confirm. It only takes a moment.</p>
+        <h3>Mac</h3>
+        <ol>
+          <li>Open the downloaded <code>Lollipop-…-mac.dmg</code> and drag Lollipop into <strong>Applications</strong>.</li>
+          <li>Open Lollipop from Applications. macOS says it can’t verify the developer. Click <strong>Done</strong>.</li>
+          <li>Open <strong>System Settings → Privacy &amp; Security</strong>, scroll down, and click <strong>Open Anyway</strong> next to Lollipop.</li>
+          <li>Confirm with your password or Touch ID. From now on Lollipop opens normally.</li>
+        </ol>
+        <p class="small">The first time Lollipop opens, macOS may ask to use <strong>Lollipop Safe Storage</strong> in your Keychain. Click <strong>Always Allow</strong>: it keeps your saved logins encrypted.</p>
+        <h3>Windows</h3>
+        <ol>
+          <li>Run <code>Lollipop-Setup-…-x64.exe</code>.</li>
+          <li>If a blue “Windows protected your PC” screen appears, click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+          <li>Follow the installer. Lollipop appears in the Start menu.</li>
+        </ol>
+        <h3>Linux</h3>
+        <ol>
+          <li><strong>AppImage</strong> (any Linux): make it runnable with <code>chmod +x Lollipop-*.AppImage</code>, then open it.</li>
+          <li><strong>.deb</strong> (Ubuntu, Debian, Mint): <code>sudo apt install ./Lollipop-*-amd64.deb</code>.</li>
+        </ol>
+        <p class="small">Lollipop tells you when a new version is ready. Install it over the old one; your tabs, themes and settings stay.</p>
+      </section>
+
+      <section id="known" class="install">
+        <h2>Good to know</h2>
+        <ul>
+          <li><strong>Signing in with Google</strong> doesn’t work yet: Google blocks new browsers built the way Lollipop is. Google Search, Maps and watching YouTube all work; we’re working on sign-in.</li>
+          <li>Something broken, or an idea? <a href="https://github.com/Djdy12/lollipop-downloads/issues/new/choose">Tell us here</a>. It really helps.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>Lollipop is a free beta. Built on Chromium.</p>
+    </footer>
+  </body>
+</html>
