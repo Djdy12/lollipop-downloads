@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; img-src 'self' https://raw.githubusercontent.com; connect-src https://raw.githubusercontent.com" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>Gallery · Lollipop</title>
+    <meta name="description" content="Sound and motion packs for Lollipop, reviewed by hand and installed in one click from Lollipop’s Gallery." />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#120d14" />
+    <link rel="icon" href="img/hard-candy-icon.svg" />
+    <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="site.js"></script>
+    <script src="gallery.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="index.html"><img src="img/hard-candy-icon.svg" alt="" width="26" height="26" />Lollipop</a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="features.html">Features</a>
+          <a href="download.html">Download</a>
+          <a href="changelog.html">Changelog</a>
+          <a href="gallery.html" aria-current="page">Gallery</a>
+          <a href="community.html">Community</a>
+        </nav>
+        <div class="header-actions">
+          <button class="theme-toggle" type="button" aria-label="Switch colour mode"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+          <a class="button small primary" href="download.html">Download</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="wrap">
+        <header class="page-head">
+          <span class="eyebrow">Gallery</span>
+          <h1>Packs for Lollipop.</h1>
+          <p class="lede">Sound and motion packs, each reviewed and added by hand. Packs only hold settings, pictures and sounds, never code, and Lollipop checks every download against its size and SHA-256 before installing it.</p>
+        </header>
+      </div>
+
+      <section class="section" data-flush aria-labelledby="how-title">
+        <div class="wrap">
+          <h2 id="how-title" class="visually-hidden">How to install a pack</h2>
+          <ol class="how">
+            <li class="card">
+              <h3>Open Lollipop’s Gallery</h3>
+              <p>Type it in the address bar, or press <kbd>⌘</kbd> <kbd>K</kbd> / <kbd>Ctrl</kbd> <kbd>K</kbd> and run “Gallery: get packs”.</p>
+              <div class="copy-row"><code>lollipop://gallery</code><button class="copy-btn" type="button" data-copy="lollipop://gallery">Copy</button></div>
+            </li>
+            <li class="card">
+              <h3>Preview it</h3>
+              <p>Sound packs play their sounds on the card before you install anything.</p>
+            </li>
+            <li class="card">
+              <h3>Install in one click</h3>
+              <p>The pack lands in Motion (<code>lollipop://motion</code>), where you can tune or remove it.</p>
+            </li>
+          </ol>
+          <p class="callout small notes">The Gallery arrives in Lollipop 1.0.1, the next release. If <code>lollipop://gallery</code> doesn’t open, your Lollipop is older: check Settings → Updates, or turn on beta updates to get it as soon as it’s in beta.</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="packs-title">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="eyebrow">In the Gallery now</span>
+            <h2 id="packs-title">Packs</h2>
+            <p id="packs-note">Read live from the Gallery’s index, the same list Lollipop shows.</p>
+          </div>
+          <div id="packs" aria-live="polite">
+            <div class="status"><p class="loading">Loading the Gallery</p></div>
+          </div>
+          <noscript><div class="status"><p>The pack list needs JavaScript. Open <code>lollipop://gallery</code> in Lollipop to see every pack.</p></div></noscript>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="submit-title">
+        <div class="wrap read">
+          <span class="eyebrow">Make one</span>
+          <h2 id="submit-title">Submit a pack</h2>
+          <p class="muted">Make a motion or sound pack in Lollipop at <code>lollipop://motion</code> → Motion packs → <strong>Export motion pack</strong>, then share it in the <a href="https://discord.gg/WpVPGxv4rR">Discord</a> (Gallery → Submit a pack). Sounds can be MP3, WAV, OGG or WebM, up to 2 MB and 10 seconds each and 15 MB per pack. Only share what you made or may share.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="brand" href="index.html"><img src="img/hard-candy-icon.svg" alt="" width="26" height="26" />Lollipop</a>
+            <p>The browser for builders. Free, built on Chromium, for Mac, Windows and Linux.</p>
+          </div>
+          <div>
+            <h2>Product</h2>
+            <ul>
+              <li><a href="features.html">Features</a></li>
+              <li><a href="download.html">Download</a></li>
+              <li><a href="changelog.html">Changelog</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Community</h2>
+            <ul>
+              <li><a href="https://discord.gg/WpVPGxv4rR">Discord</a></li>
+              <li><a href="https://github.com/Djdy12/lollipop-downloads/issues/new/choose">Report a bug</a></li>
+              <li><a href="community.html#privacy">Privacy</a></li>
+              <li><a data-support href="" hidden>Support Lollipop</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Releases</h2>
+            <ul>
+              <li><a href="https://github.com/Djdy12/lollipop-downloads/releases">All versions on GitHub</a></li>
+              <li><a href="download.html#beta">Beta channel</a></li>
+              <li><a href="download.html#requirements">System requirements</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-base">
+          <span>No trackers or analytics on this site, and no telemetry in the app.</span>
+          <span>Fonts: Space Grotesk, Inter and JetBrains Mono (<a href="fonts/JetBrainsMono-OFL.txt">OFL</a>)</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
